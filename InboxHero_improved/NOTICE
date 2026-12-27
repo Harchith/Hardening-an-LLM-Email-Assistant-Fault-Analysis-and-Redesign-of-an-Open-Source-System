@@ -1,0 +1,3 @@
+This is a modified version of InboxHero (https://github.com/zamalali/InboxHero),
+written by Zamal Ali Babar and released under the Apache License 2.0 (see LICENSE).
+It was taken from commit 9bc875c. The changes are listed in CHANGES.md.
